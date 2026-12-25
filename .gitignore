@@ -1,0 +1,14 @@
+# trained artefacts (re-create them with `python -m src.train`)
+artifacts*/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# tooling / os
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
